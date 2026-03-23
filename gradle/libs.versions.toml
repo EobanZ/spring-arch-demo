@@ -1,0 +1,19 @@
+[versions]
+spring-boot = "4.0.3"
+spring-modulith = "1.4.0"
+jmolecules = "1.9.0"
+jmolecules-integrations = "0.22.0"
+
+[libraries]
+spring-modulith-bom = { module = "org.springframework.modulith:spring-modulith-bom", version.ref = "spring-modulith" }
+spring-modulith-starter-core = { module = "org.springframework.modulith:spring-modulith-starter-core" }
+spring-modulith-starter-jpa = { module = "org.springframework.modulith:spring-modulith-starter-jpa" }
+spring-modulith-test = { module = "org.springframework.modulith:spring-modulith-test" }
+jmolecules-ddd = { module = "org.jmolecules:jmolecules-ddd", version.ref = "jmolecules" }
+jmolecules-events = { module = "org.jmolecules:jmolecules-events", version.ref = "jmolecules" }
+jmolecules-spring = { module = "org.jmolecules.integrations:jmolecules-spring", version.ref = "jmolecules-integrations" }
+jmolecules-jpa = { module = "org.jmolecules.integrations:jmolecules-jpa", version.ref = "jmolecules-integrations" }
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version = "1.1.7" }
